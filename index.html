@@ -14,6 +14,7 @@
     <a class="wordmark" href="./" aria-label="Homepage">w<span>.</span></a>
     <nav aria-label="Main navigation">
       <a href="#about">About</a>
+      <a href="#projects">Projects</a>
       <a href="#learning">Learning</a>
       <a href="https://github.com/wangzz887412-code">GitHub <span aria-hidden="true">↗</span></a>
     </nav>
@@ -24,8 +25,11 @@
       <div class="hero-copy">
         <p class="eyebrow"><span class="dot" aria-hidden="true"></span> A PERSONAL CORNER OF THE WEB</p>
         <h1 id="intro-title">Hello, I'm<br><span class="handle">wangzz887412-code</span><span class="accent">.</span></h1>
-        <p class="intro">Learning by doing.<br>Building something small, one step at a time.</p>
-        <a class="button" href="#about">A little about me <span aria-hidden="true">↓</span></a>
+        <p class="intro">Learning by doing — building interactive web experiences with art, physics, and code.</p>
+        <div class="hero-actions">
+          <a class="button" href="#projects">Explore my projects <span aria-hidden="true">↓</span></a>
+          <a class="button button-ghost" href="#about">About me</a>
+        </div>
       </div>
       <div class="illustration" aria-hidden="true">
         <div class="orbit orbit-one"></div>
@@ -45,13 +49,46 @@
     <section id="about" class="about section" aria-labelledby="about-title">
       <div><p class="eyebrow">01 / ABOUT</p><h2 id="about-title">A curious beginner.</h2></div>
       <div class="about-copy">
-        <p>I'm wangzz887412-code. I'm learning how to use Git, collaborate with GitHub, and turn simple ideas into web pages.</p>
-        <p>This is my little space to introduce myself and share what I'm learning. For now, I'm starting with the basics and enjoying the process.</p>
+        <p>I'm <strong>wangzz887412-code</strong> (茂池). I enjoy blending visual art, interactive physics, and clean front-end engineering into playable web projects.</p>
+        <p>This homepage collects what I've built on my own and with teammates — from creative HTML5 Canvas experiments to collaborative course projects.</p>
+      </div>
+    </section>
+
+    <section id="projects" class="section" aria-labelledby="projects-title">
+      <p class="eyebrow">02 / PROJECTS</p>
+      <h2 id="projects-title">Selected work.</h2>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-meta">
+            <span class="card-number">PERSONAL PROJECT</span>
+            <span class="tag">HTML5 Canvas · Web Audio</span>
+          </div>
+          <h3>Ink &amp; Ripple · 墨韵渡舟</h3>
+          <p>An Eastern ink-wash ripple physics puzzle game built with pure HTML5 Canvas and procedural Web Audio. Tap or hold to send ink ripples guiding a paper boat through koi-filled waters, 6 dynamic auto-cycling weathers, melodic pentatonic clicks, a custom level workshop, scroll-painting PNG export, and an interactive dual-form Li Bai companion.</p>
+          <p class="project-note"><strong>Verification:</strong> Automated Node physics tests (<code>physics-test.cjs</code>) covering levels, koi collisions, charge waves, and weather transitions.</p>
+          <div class="project-links">
+            <a class="button button-sm" href="https://wangzz887412-code.github.io/ink-ripple/">Live Demo <span aria-hidden="true">↗</span></a>
+            <a class="button button-sm button-ghost" href="https://github.com/wangzz887412-code/ink-ripple">Source Code <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-meta">
+            <span class="card-number">TEAM PROJECT</span>
+            <span class="tag">GBU-GEC019F · Fall 2026</span>
+          </div>
+          <h3>Course Group Project</h3>
+          <p>Collaborative course project developed with my assigned project team under <strong>GBU-GEC019F (Fall 2026 Class)</strong>. Shared release link and detailed individual contribution will be linked here once the group release URL is finalized.</p>
+          <p class="project-note"><strong>My contribution:</strong> Collaborating with teammates on repository workflow, feature implementation, and testing.</p>
+          <div class="project-links">
+            <a class="button button-sm button-ghost" href="https://github.com/GBU-GEC019F">Course Org <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
       </div>
     </section>
 
     <section id="learning" class="section" aria-labelledby="learning-title">
-      <p class="eyebrow">02 / CURRENTLY EXPLORING</p>
+      <p class="eyebrow">03 / CURRENTLY EXPLORING</p>
       <h2 id="learning-title">Three things on my desk.</h2>
       <div class="cards">
         <article class="card"><span class="card-number">01</span><h3>Git</h3><p>Understanding how small changes become a project's history.</p><span class="tag">Version control</span></article>
